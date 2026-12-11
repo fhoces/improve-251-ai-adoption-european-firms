@@ -9,7 +9,7 @@
 | Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan and code), under the census project's improvement protocol |
-| Cost | 4.39 dollars at list prices (search and plan 1.47, code 2.92) |
+| Cost | 3.49 dollars at list prices (search and plan 0.57, code 2.92) |
 
 ## 1. Summary
 The paper estimates that AI adoption raises the labor productivity of EU firms by about 4 percent (Table 2, column 4),
