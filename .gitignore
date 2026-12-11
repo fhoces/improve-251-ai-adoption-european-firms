@@ -1,0 +1,9 @@
+*.csv
+!improved/out/*.csv
+*.dta
+*.xlsx
+*.pdf
+*.zip
+__pycache__/
+results/
+tmp*/
