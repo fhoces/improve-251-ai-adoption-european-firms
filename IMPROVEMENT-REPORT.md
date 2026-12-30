@@ -5,8 +5,8 @@
 | Study | AI adoption, productivity and employment: Evidence from European firms |
 | Authors | Inaki Aldasoro, Leonardo Gambacorta, Rozalia Pal, Debora Revoltella, Christoph Weiss and Marcin Wolski, 2026 |
 | Version used | EIB Working Paper 2026/02, title page dated December 8, 2025 (https://doi.org/10.2867/1772538) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan and code), under the census project's improvement protocol |
 | Cost | 3.49 dollars at list prices (search and plan 0.57, code 2.92) |
@@ -15,7 +15,7 @@
 The paper estimates that AI adoption raises the labor productivity of EU firms by about 4 percent (Table 2, column 4),
 using the adoption of matched US firms as an external source of variation. The authors published no code and their
 data are not public. This repository adds Python code, written from the paper, that would produce Table 2 from the
-EIBIS and ORBIS data; it raises the census score from 3 to 4 of 7, because code now exists, while the result itself
+EIBIS and ORBIS data; it raises the census score from 2 to 3 of 6, because code now exists, while the result itself
 still cannot be re-run without the data.
 
 ## 2. What the authors published
